@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio di Samuele Borgese, sviluppatore software full stack." />
+  <title>Samuele Borgese | Portfolio Book</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <a
+        class="brand"
+        id="brandHome"
+        href="#coverPage"
+        aria-label="Torna alla copertina"
+      >
+        Samuele Borgese<span>.</span>
+      </a>
+      <p>Portfolio Book</p>
+    </header>
+
+    <section class="book-stage" aria-label="Portfolio interattivo">
+      <div class="book" id="book">
+        <article class="page cover active" id="coverPage" data-page="0">
+          <div class="cover-copy">
+            <span class="eyebrow">Full Stack Developer</span>
+            <h1>Samuele<br><em>Portfolio</em></h1>
+            <p>Progetti web, applicazioni gestionali e soluzioni scalabili.</p>
+          </div>
+
+          <button class="primary-button start-button" type="button" data-next>
+            Apri il portfolio <span aria-hidden="true">→</span>
+          </button>
+
+          <small>© 2026</small>
+        </article>
+
+        <article class="page" data-page="1">
+          <div class="page-number">01</div>
+
+          <div class="page-grid profile-grid">
+            <section>
+              <span class="section-label">Profilo</span>
+              <h3>
+                Sviluppo, gestisco e implemento soluzioni web efficaci.
+                Risolvo problemi complessi con approcci innovativi.
+              </h3>
+              <p class="lead">
+                Sono uno sviluppatore orientato al full stack development,
+                con particolare attenzione alla creazione di soluzioni
+                scalabili e performanti.
+              </p>
+
+              <div class="tag-list">
+                <span>Java</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Spring Boot</span>
+                <span>Angular</span>
+                <span>PostgreSQL</span>
+                <span>MySQL</span>
+                <span>Python</span>
+                <span>R</span>
+                <span>AI</span>
+                <span>Adattamento ad altri framework e tecnologie</span>
+              </div>
+            </section>
+
+            <aside class="profile-card">
+              <div class="avatar">S</div>
+              <h3>Samuele</h3>
+              <p>Laurea in Ingegneria Informatica</p>
+
+              <div class="mini-stat">
+                <strong>2+</strong>
+                <span>progetti completi</span>
+              </div>
+
+              <div class="mini-stat">
+                <strong>Full stack</strong>
+                <span>frontend + backend</span>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <article class="page" data-page="2">
+          <div class="page-number">02</div>
+          <span class="section-label">Competenze</span>
+          <h2>Il mio stack principale</h2>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <span>01</span>
+              <h3>Backend</h3>
+              <p>Java, Spring Boot, Spring Security, REST API, JWT, JPA e Hibernate.</p>
+            </div>
+
+            <div class="skill-card">
+              <span>02</span>
+              <h3>Frontend</h3>
+              <p>Angular, TypeScript, HTML, CSS e responsive design.</p>
+            </div>
+
+            <div class="skill-card">
+              <span>03</span>
+              <h3>Database</h3>
+              <p>PostgreSQL, MySQL e DBeaver.</p>
+            </div>
+
+            <div class="skill-card">
+              <span>04</span>
+              <h3>Workflow</h3>
+              <p>Git, GitHub e Postman.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="page" data-page="3">
+          <div class="page-number">03</div>
+          <span class="section-label">Progetto in evidenza</span>
+
+          <div class="featured-project">
+            <div class="project-visual screenshot-card screenshot-card--eletek">
+              <button
+                class="screenshot-open"
+                type="button"
+                data-image="./assets/eletek.png"
+                data-alt="Dashboard del gestionale aziendale Eletek"
+                aria-label="Visualizza lo screenshot completo del gestionale Eletek"
+              >
+                <img
+                  src="./assets/eletek.png"
+                  alt="Dashboard del gestionale aziendale Eletek"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <span class="screenshot-zoom-label">
+                  <span aria-hidden="true">⛶</span>
+                  Visualizza
+                </span>
+              </button>
+            </div>
+
+            <div class="project-copy">
+              <span class="project-type">Web app</span>
+              <h2>Gestionale Eletek</h2>
+              <p>
+                Gestionale per interventi tecnici destinato all’uso interno aziendale.
+              </p>
+              <ul>
+                <li>Spring Boot + Angular + Bootstrap</li>
+                <li>Gestione e storico degli interventi</li>
+                <li>Interfaccia ottimizzata per smartphone</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="page" data-page="4">
+          <div class="page-number">04</div>
+          <span class="section-label">Progetto in evidenza</span>
+
+          <div class="featured-project">
+            <div class="project-visual screenshot-card screenshot-card--gymfocus">
+              <button
+                class="screenshot-open"
+                type="button"
+                data-image="./assets/gym.png"
+                data-alt="Dashboard dell’applicazione GymFocus"
+                aria-label="Visualizza lo screenshot completo di GymFocus"
+              >
+                <img
+                  src="./assets/gym.png"
+                  alt="Dashboard dell’applicazione GymFocus"
+                  loading="lazy"
+                  draggable="false"
+                >
+                <span class="screenshot-zoom-label">
+                  <span aria-hidden="true">⛶</span>
+                  Visualizza
+                </span>
+              </button>
+            </div>
+
+            <div class="project-copy">
+              <span class="project-type">Mobile-first web app</span>
+              <h2>GymFocus</h2>
+              <p>
+                Applicazione personale per creare schede, registrare serie e
+                ripetizioni, recuperare i dati dell’ultimo allenamento e
+                controllare i progressi.
+              </p>
+              <ul>
+                <li>Spring Boot + Angular</li>
+                <li>Storico degli allenamenti</li>
+                <li>Interfaccia ottimizzata per smartphone</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="page" data-page="5">
+          <div class="page-number">05</div>
+          <span class="section-label">Carriera</span>
+          <h2>Esperienze</h2>
+
+          <div class="projects-list">
+            <article>
+              <div>
+                <span>01</span>
+                <h3>
+                  Full Stack Web Developer | Universo S.r.l. (Forma.Temp) —
+                  Corso di formazione professionale
+                </h3>
+              </div>
+              <p>
+                Percorso formativo intensivo sullo sviluppo full stack con Java,
+                Spring, Angular e tecnologie correlate. Consolidamento delle basi
+                di programmazione orientata agli oggetti, HTML, CSS, JavaScript,
+                Angular, Spring, Spring Boot e introduzione al deploy di
+                un’applicazione web.
+              </p>
+              <small>18 maggio 2026 – 1 luglio 2026 | 248 ore</small>
+            </article>
+
+            <article>
+              <div>
+                <span>02</span>
+                <h3>Full Stack Developer | Do Different</h3>
+              </div>
+              <p>
+                Esperienza lavorativa come sviluppatore full stack presso
+                l’azienda Do Different.
+              </p>
+              <small>Oggi</small>
+            </article>
+
+            <article>
+              <div>
+                <span>03</span>
+                <h3>Tutor per lezioni private di Matematica e Informatica</h3>
+              </div>
+              <p>
+                Esperienza come tutor privato di matematica e informatica per
+                studenti della scuola superiore.
+              </p>
+              <small>2024 – Oggi</small>
+            </article>
+          </div>
+        </article>
+
+        <article class="page" data-page="6">
+          <div class="page-number">06</div>
+          <span class="section-label">Metodo</span>
+          <h2>Come lavoro su un progetto</h2>
+
+          <div class="timeline">
+            <div>
+              <span>1</span>
+              <section>
+                <h3>Organizzazione e analisi dei requisiti</h3>
+                <p>
+                  Definisco obiettivi, utenti, flussi principali e vincoli,
+                  interfacciandomi con il cliente.
+                </p>
+              </section>
+            </div>
+
+            <div>
+              <span>2</span>
+              <section>
+                <h3>Scelte progettuali</h3>
+                <p>
+                  Definisco le tecnologie e le architetture più adeguate per
+                  soddisfare i requisiti identificati.
+                </p>
+              </section>
+            </div>
+
+            <div>
+              <span>3</span>
+              <section>
+                <h3>Progettazione</h3>
+                <p>
+                  Progetto l’architettura e la struttura del sistema utilizzando
+                  gli ambienti di sviluppo più adatti.
+                </p>
+              </section>
+            </div>
+
+            <div>
+              <span>4</span>
+              <section>
+                <h3>Sviluppo</h3>
+                <p>
+                  Implemento le funzionalità definite assicurandomi della qualità
+                  e della manutenibilità del codice.
+                </p>
+              </section>
+            </div>
+
+            <div>
+              <span>5</span>
+              <section>
+                <h3>Test e consegna</h3>
+                <p>
+                  Verifico i casi reali e preparo il progetto per l’utilizzo in
+                  base alle esigenze del cliente.
+                </p>
+              </section>
+            </div>
+          </div>
+        </article>
+
+        <article class="page contact-page" data-page="7">
+          <div class="page-number">07</div>
+          <span class="section-label">Contatti</span>
+          <h2>Scrivimi se sei interessato al mio profilo o alle mie competenze.</h2>
+          <p class="lead">Sono disponibile per collaborazioni e progetti interessanti.</p>
+
+          <div class="contact-links">
+            <a href="tel:+393480069717">
+              <span>Cellulare</span>
+              <strong>+39 348 006 9717</strong>
+              <b aria-hidden="true">↗</b>
+            </a>
+
+            <a href="mailto:samuele10803@libero.it">
+              <span>Email</span>
+              <strong>samuele10803@libero.it</strong>
+              <b aria-hidden="true">↗</b>
+            </a>
+
+            <a
+              href="https://www.instagram.com/samueleborgese_"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Instagram</span>
+              <strong>samueleborgese_</strong>
+              <b aria-hidden="true">↗</b>
+            </a>
+
+            <a
+              href="https://github.com/SamueleBorgese7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>GitHub</span>
+              <strong>SamueleBorgese7</strong>
+              <b aria-hidden="true">↗</b>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/samuele-borgese-b219043a3/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>LinkedIn</span>
+              <strong>Samuele Borgese</strong>
+              <b aria-hidden="true">↗</b>
+            </a>
+          </div>
+
+          <a
+            href="./assets/CV_Samuele_Borgese.docx"
+            download="CV_Samuele_Borgese.docx"
+            class="cv-download-btn"
+          >
+            Scarica il mio CV
+          </a>
+        </article>
+
+        <article class="page back-cover" data-page="8">
+          <div class="cover-mark">S</div>
+          <h2>Grazie per la visita.</h2>
+          <p>Il portfolio finisce qui, ma i progetti continuano.</p>
+
+          <button id="restartButton" type="button">
+            Torna alla copertina
+          </button>
+        </article>
+      </div>
+
+      <nav class="book-controls" aria-label="Navigazione pagine">
+        <button id="prevButton" type="button" aria-label="Pagina precedente">←</button>
+
+        <div class="progress-wrap">
+          <span id="pageIndicator">Copertina</span>
+          <div class="progress" aria-hidden="true">
+            <i id="progressBar"></i>
+          </div>
+        </div>
+
+        <button id="nextButton" type="button" aria-label="Pagina successiva">→</button>
+      </nav>
+    </section>
+  </main>
+
+  <div
+    class="image-lightbox"
+    id="imageLightbox"
+    aria-hidden="true"
+  >
+    <div
+      class="image-lightbox__content"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Anteprima immagine del progetto"
+    >
+      <button
+        class="image-lightbox__close"
+        id="closeLightbox"
+        type="button"
+        aria-label="Chiudi l’immagine"
+      >
+        ×
+      </button>
+
+      <img id="lightboxImage" src="" alt="">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
