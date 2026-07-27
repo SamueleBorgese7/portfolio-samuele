@@ -3,6 +3,10 @@
    ========================================================= */
 
 :root {
+  /* Fallback + blocco della conversione automatica in tema scuro */
+  color-scheme: light;
+  color-scheme: only light;
+
   --bg: #e9edf2;
   --bg-secondary: #f5f2ec;
 
@@ -52,6 +56,9 @@
 
 html {
   scroll-behavior: smooth;
+  color-scheme: light;
+  color-scheme: only light;
+  background-color: #f5f2ec;
 }
 
 body {
@@ -2105,5 +2112,86 @@ body.lightbox-open {
     width: 100%;
     height: 430px;
     min-height: 350px;
+  }
+}
+
+/* =========================================================
+   PALETTE FISSA
+   Identica con modalità chiara o scura del dispositivo
+   ========================================================= */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light;
+    color-scheme: only light;
+
+    --bg: #e9edf2;
+    --bg-secondary: #f5f2ec;
+
+    --surface: #fffdf8;
+    --surface-soft: #f6f1e8;
+    --surface-card: rgba(255, 255, 255, 0.76);
+
+    --ink: #17252d;
+    --ink-soft: #33464f;
+    --muted: #687980;
+
+    --line: rgba(23, 37, 45, 0.12);
+    --line-strong: rgba(23, 37, 45, 0.2);
+
+    --accent: #c9794f;
+    --accent-hover: #ad603b;
+    --accent-soft: rgba(201, 121, 79, 0.12);
+
+    --secondary: #1f5964;
+    --secondary-dark: #153f47;
+    --secondary-soft: rgba(31, 89, 100, 0.1);
+
+    --cream: #f2e9db;
+    --white: #ffffff;
+
+    --shadow-small:
+      0 8px 20px rgba(34, 49, 56, 0.08);
+
+    --shadow-medium:
+      0 18px 45px rgba(34, 49, 56, 0.14);
+
+    --shadow-book:
+      0 35px 90px rgba(34, 49, 56, 0.24);
+  }
+
+  html,
+  body {
+    color-scheme: light;
+    color-scheme: only light;
+    background-color: #f5f2ec;
+  }
+
+  body {
+    color: var(--ink);
+    background:
+      radial-gradient(
+        circle at 8% 10%,
+        rgba(201, 121, 79, 0.16),
+        transparent 28%
+      ),
+      radial-gradient(
+        circle at 92% 85%,
+        rgba(31, 89, 100, 0.16),
+        transparent 32%
+      ),
+      linear-gradient(
+        135deg,
+        var(--bg-secondary),
+        var(--bg)
+      );
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    filter: none;
   }
 }

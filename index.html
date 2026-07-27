@@ -4,7 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio di Samuele Borgese, sviluppatore software full stack." />
-<meta name="theme-color" content="#f5f2ec">
+
+  <!-- Il portfolio usa sempre la stessa palette chiara -->
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <meta name="theme-color" content="#f5f2ec">
+
+  <!-- Applicato prima del CSS esterno per evitare variazioni durante il caricamento -->
+  <style>
+    :root,
+    html,
+    body {
+      color-scheme: light;
+    }
+  </style>
 
   <title>Samuele Borgese | Portfolio Book</title>
 
@@ -14,7 +27,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20260727-1" />
 </head>
 <body>
   <div class="ambient ambient-one"></div>
