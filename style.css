@@ -593,7 +593,7 @@ h1 em {
     );
 
   box-shadow:
-    0 12px 26px rgba(229, 0, 125, 0.28);
+    #e58900,
 }
 
 .start-button:hover {
